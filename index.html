@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>Password Strength Checker</h1>
+        <p class="subtitle">Create a strong password to protect your account</p>
+
+        <!-- Password Input Field -->
+        <div class="input-group">
+          <label for="password">Enter Password:</label>
+          <div class="password-input-wrapper">
+            <input
+              type="password"
+              id="password"
+              placeholder="Type your password..."
+              autocomplete="off"
+            />
+            <button class="toggle-password" id="toggleBtn" type="button">
+              <span class="eye-icon">👁️</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Strength Indicator -->
+        <div class="strength-container">
+          <div class="strength-meter">
+            <div class="strength-meter-fill" id="strengthMeter"></div>
+          </div>
+          <p class="strength-text">
+            Strength: <span id="strengthLabel">-</span>
+          </p>
+        </div>
+
+        <!-- Requirements Checklist -->
+        <div class="requirements">
+          <p class="requirements-title">Password Requirements:</p>
+          <ul class="requirements-list">
+            <li class="requirement" id="req-length">
+              <span class="icon">✓</span>
+              <span class="text">At least 8 characters</span>
+            </li>
+            <li class="requirement" id="req-uppercase">
+              <span class="icon">✓</span>
+              <span class="text">One uppercase letter (A-Z)</span>
+            </li>
+            <li class="requirement" id="req-lowercase">
+              <span class="icon">✓</span>
+              <span class="text">One lowercase letter (a-z)</span>
+            </li>
+            <li class="requirement" id="req-number">
+              <span class="icon">✓</span>
+              <span class="text">One number (0-9)</span>
+            </li>
+            <li class="requirement" id="req-special">
+              <span class="icon">✓</span>
+              <span class="text">One special character (!@#$%^&*)</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Password Info -->
+        <div class="password-info">
+          <div class="info-item">
+            <span class="info-label">Password Length:</span>
+            <span class="info-value" id="lengthValue">0</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Score:</span>
+            <span class="info-value" id="scoreValue">0%</span>
+          </div>
+        </div>
+
+        <!-- Suggestions -->
+        <div class="suggestions" id="suggestions"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
